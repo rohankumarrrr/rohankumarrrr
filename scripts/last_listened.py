@@ -1,11 +1,3 @@
-"""Write Rohan's latest last.fm track into README.md, between the last-listened markers.
-
-Same source as the Scrobbler widget on rohan-is.me (user.getrecenttracks). Run by
-.github/workflows/last-listened.yml; it only rewrites the README when the line changes,
-so the workflow only commits when the track (or now-playing state) changes.
-
-Env: LASTFM_API_KEY (required), LASTFM_USER (default imaduck2025).
-"""
 import json
 import os
 import re
@@ -16,36 +8,64 @@ from pathlib import Path
 
 README = Path(__file__).resolve().parent.parent / "README.md"
 START, END = "<!-- last-listened:start -->", "<!-- last-listened:end -->"
+API_ROOT = "https://api.listenbrainz.org/1/user"
 
 
 def md_escape(s):
-    """Keep track and artist names from being read as markdown."""
     return re.sub(r"([\\`*_{}\[\]<>()#+!|~])", r"\\\1", s)
 
 
-def latest_track(user, key):
-    query = urllib.parse.urlencode({"method": "user.getrecenttracks", "user": user, "api_key": key,
-                                    "format": "json", "limit": 1})
-    req = urllib.request.Request(f"https://ws.audioscrobbler.com/2.0/?{query}",
-                                 headers={"User-Agent": "rohankumarrrr-profile-readme"})
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.load(resp)
-    tracks = data["recenttracks"]["track"]
-    if isinstance(tracks, dict):  # a single track comes back as an object, not a list
-        tracks = [tracks]
-    if not tracks:
+def track_url(metadata):
+    info = metadata.get("additional_info") or {}
+    mapping = metadata.get("mbid_mapping") or {}
+    candidates = [
+        info.get("origin_url"),
+        info.get("spotify_id"),
+        f"https://musicbrainz.org/recording/{mapping['recording_mbid']}" if mapping.get("recording_mbid") else None,
+    ]
+    for url in candidates:
+        if isinstance(url, str) and url.startswith(("https://", "http://")):
+            return url.replace(")", "%29").replace(" ", "%20")
+    return ""
+
+
+def parse_listen(listen, now=False):
+    meta = listen.get("track_metadata") or {}
+    name = meta.get("track_name")
+    artist = meta.get("artist_name")
+    if not name or not artist:
         return None
-    t = tracks[0]
     return {
-        "name": t["name"],
-        "artist": t["artist"]["#text"],
-        "url": t.get("url", ""),
-        "now": t.get("@attr", {}).get("nowplaying") == "true",
+        "name": name,
+        "artist": artist,
+        "url": track_url(meta),
+        "now": now,
     }
 
 
+def fetch_json(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "rohankumarrrr-profile-readme"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.load(resp)
+
+
+def latest_track(user):
+    encoded = urllib.parse.quote(user, safe="")
+    playing = fetch_json(f"{API_ROOT}/{encoded}/playing-now")
+    now_listens = (playing.get("payload") or {}).get("listens") or []
+    if now_listens:
+        track = parse_listen(now_listens[0], now=True)
+        if track:
+            return track
+
+    recent = fetch_json(f"{API_ROOT}/{encoded}/listens?count=1")
+    listens = (recent.get("payload") or {}).get("listens") or []
+    if not listens:
+        return None
+    return parse_listen(listens[0], now=False)
+
+
 def render(track):
-    # Lowercase like the site. No "x hours ago": it would go stale between runs.
     lead = "currently listening to" if track["now"] else "last listened to"
     name = md_escape(track["name"].lower())
     title = f"[{name}]({track['url']})" if track["url"] else name
@@ -53,15 +73,11 @@ def render(track):
 
 
 def main():
-    key = os.environ.get("LASTFM_API_KEY")
-    if not key:  # skip quietly so a missing secret doesn't fail (and email about) every scheduled run
-        print("LASTFM_API_KEY is not set, README unchanged")
-        return
-    user = os.environ.get("LASTFM_USER", "imaduck2025")
+    user = os.environ.get("LISTENBRAINZ_USER", "rohankumarrr")
     try:
-        track = latest_track(user, key)
-    except Exception as exc:  # leave the README alone if last.fm is down
-        print(f"last.fm request failed, README unchanged: {exc}")
+        track = latest_track(user)
+    except Exception as exc:
+        print(f"listenbrainz request failed, README unchanged: {exc}")
         return
     if not track:
         print("no recent tracks, README unchanged")
@@ -71,7 +87,6 @@ def main():
     pattern = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
     if not pattern.search(text):
         sys.exit("last-listened markers not found in README.md")
-    # markers on their own lines: a line that starts with an HTML comment would be rendered as raw HTML
     updated = pattern.sub(lambda _: f"{START}\n{render(track)}\n{END}", text, count=1)
     if updated == text:
         print("unchanged")

@@ -1,9 +1,8 @@
 name: last listened
 
-# Rewrites the last-listened line in README.md from last.fm. Commits only when it changes.
 on:
   schedule:
-    - cron: "*/15 * * * *"   # GitHub may start scheduled runs late
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,8 +21,7 @@ jobs:
 
       - name: Fetch the latest track
         env:
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
-          LASTFM_USER: imaduck2025
+          LISTENBRAINZ_USER: rohankumarrr
         run: python3 scripts/last_listened.py
 
       - name: Commit if it changed
