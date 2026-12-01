@@ -11,7 +11,7 @@ before this: pinterest's first-party agentic harness for autonomous vulnerabilit
 statistics + cs @ uiuc in the background, with a [paper at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-last listened to: [when i come around](https://www.last.fm/music/Green+Day/_/When+I+Come+Around) by green day
+last listened to: [it's not like that anymore](https://open.spotify.com/track/5FzY8uPr7G9U3cKq37DOd1) by tiffany day
 <!-- last-listened:end -->
 
 <samp>
