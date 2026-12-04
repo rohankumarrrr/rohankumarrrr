@@ -11,7 +11,7 @@ before this: pinterest's first-party agentic harness for autonomous vulnerabilit
 statistics + cs @ uiuc in the background, with a [paper at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-last listened to: [say it again](https://open.spotify.com/track/3KRsMB7fhDHi9RAlBKhVaH) by 2hollis
+last listened to: [laugh now cry later \(feat. lil durk\)](https://open.spotify.com/track/2SAqBLGA283SUiwJ3xOUVI) by drake, lil durk
 <!-- last-listened:end -->
 
 <samp>
