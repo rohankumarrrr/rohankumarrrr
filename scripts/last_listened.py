@@ -2,44 +2,38 @@ import json
 import os
 import re
 import sys
-import urllib.parse
 import urllib.request
 from pathlib import Path
 
 README = Path(__file__).resolve().parent.parent / "README.md"
 START, END = "<!-- last-listened:start -->", "<!-- last-listened:end -->"
-API_ROOT = "https://api.listenbrainz.org/1/user"
+DEFAULT_API_URL = "https://www.rohan-is.me/api/last-listened"
 
 
 def md_escape(s):
     return re.sub(r"([\\`*_{}\[\]<>()#+!|~])", r"\\\1", s)
 
 
-def track_url(metadata):
-    info = metadata.get("additional_info") or {}
-    mapping = metadata.get("mbid_mapping") or {}
-    candidates = [
-        info.get("origin_url"),
-        info.get("spotify_id"),
-        f"https://musicbrainz.org/recording/{mapping['recording_mbid']}" if mapping.get("recording_mbid") else None,
-    ]
-    for url in candidates:
-        if isinstance(url, str) and url.startswith(("https://", "http://")):
-            return url.replace(")", "%29").replace(" ", "%20")
+def safe_url(value):
+    if isinstance(value, str) and value.startswith(("https://", "http://")):
+        return value.replace(")", "%29").replace(" ", "%20")
     return ""
 
 
-def parse_listen(listen, now=False):
-    meta = listen.get("track_metadata") or {}
-    name = meta.get("track_name")
-    artist = meta.get("artist_name")
-    if not name or not artist:
+def parse_track(payload):
+    if not isinstance(payload, dict):
+        return None
+    name = payload.get("name")
+    artist = payload.get("artist")
+    if not isinstance(name, str) or not name.strip():
+        return None
+    if not isinstance(artist, str) or not artist.strip():
         return None
     return {
-        "name": name,
-        "artist": artist,
-        "url": track_url(meta),
-        "now": now,
+        "name": name.strip(),
+        "artist": artist.strip(),
+        "url": safe_url(payload.get("url")),
+        "now": bool(payload.get("nowPlaying")),
     }
 
 
@@ -49,20 +43,8 @@ def fetch_json(url):
         return json.load(resp)
 
 
-def latest_track(user):
-    encoded = urllib.parse.quote(user, safe="")
-    playing = fetch_json(f"{API_ROOT}/{encoded}/playing-now")
-    now_listens = (playing.get("payload") or {}).get("listens") or []
-    if now_listens:
-        track = parse_listen(now_listens[0], now=True)
-        if track:
-            return track
-
-    recent = fetch_json(f"{API_ROOT}/{encoded}/listens?count=1")
-    listens = (recent.get("payload") or {}).get("listens") or []
-    if not listens:
-        return None
-    return parse_listen(listens[0], now=False)
+def latest_track(api_url):
+    return parse_track(fetch_json(api_url))
 
 
 def render(track):
@@ -73,11 +55,11 @@ def render(track):
 
 
 def main():
-    user = os.environ.get("LISTENBRAINZ_USER", "rohankumarrr")
+    api_url = os.environ.get("LAST_LISTENED_URL", DEFAULT_API_URL)
     try:
-        track = latest_track(user)
+        track = latest_track(api_url)
     except Exception as exc:
-        print(f"listenbrainz request failed, README unchanged: {exc}")
+        print(f"last-listened request failed, README unchanged: {exc}")
         return
     if not track:
         print("no recent tracks, README unchanged")
