@@ -11,7 +11,7 @@ before this: pinterest's first-party agentic harness for autonomous vulnerabilit
 statistics + cs @ uiuc in the background, with a [paper at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [tell me](https://open.spotify.com/track/7h3nwFlCtiRcS312M4tHEF) by suzy sheer
+currently listening to: [head over heels - dave bascombe 7" n.mix](https://open.spotify.com/track/5lwQGZYF4BXOzFtXc5zk8q) by tears for fears, dave bascombe
 <!-- last-listened:end -->
 
 <samp>
