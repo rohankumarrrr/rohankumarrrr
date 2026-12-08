@@ -11,7 +11,7 @@ before this: pinterest's first-party agentic harness for autonomous vulnerabilit
 statistics + cs @ uiuc in the background, with a [paper at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [og \(feat. curren$y\)](https://open.spotify.com/track/6u3oWF5vlFwF0M1QCYJ5MO) by snoop dogg, wiz khalifa, curren$y
+currently listening to: [ups & downs](https://open.spotify.com/track/2lvnBAJeR0YOpOWo10XwMv) by kyle
 <!-- last-listened:end -->
 
 <samp>
