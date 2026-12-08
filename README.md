@@ -11,7 +11,7 @@ before this: pinterest's first-party agentic harness for autonomous vulnerabilit
 statistics + cs @ uiuc in the background, with a [paper at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [ok \(feat. don toliver\)](https://open.spotify.com/track/5UNo2nitxVTkBA9QYmnHJx) by kanye west, ye, don toliver
+last listened to: [self love \(spider-man: across the spider-verse\) \(metro boomin & coi leray\)](https://open.spotify.com/track/0AAMnNeIc6CdnfNU85GwCH) by metro boomin, coi leray
 <!-- last-listened:end -->
 
 <samp>
