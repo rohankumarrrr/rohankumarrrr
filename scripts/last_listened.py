@@ -59,11 +59,9 @@ def main():
     try:
         track = latest_track(api_url)
     except Exception as exc:
-        print(f"last-listened request failed, README unchanged: {exc}")
-        return
+        sys.exit(f"last-listened request failed, README unchanged: {exc}")
     if not track:
-        print("no recent tracks, README unchanged")
-        return
+        sys.exit("last-listened returned no track, README unchanged")
 
     text = README.read_text(encoding="utf-8")
     pattern = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)

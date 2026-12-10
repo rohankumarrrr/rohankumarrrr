@@ -56,6 +56,6 @@ The generator subsets each font to the characters in use and renames the subset 
 
 ## Last listened line
 
-`last_listened.py` writes the latest Spotify track into `README.md`, between the `last-listened` comment markers. It reads from `https://www.rohan-is.me/api/last-listened`, the same Vercel endpoint used by the widget on rohan-is.me. `.github/workflows/last-listened.yml` runs it every 15 minutes and commits only when the line changes. GitHub may start scheduled runs late.
+`last_listened.py` writes the latest Spotify track into `README.md`, between the `last-listened` comment markers. It reads from `https://www.rohan-is.me/api/last-listened`, the same Vercel endpoint used by the widget on rohan-is.me. `.github/workflows/last-listened.yml` runs it every 15 minutes and commits only when the line changes. If the endpoint errors or returns no track, the script exits non-zero, so the run fails and the README keeps its last line. GitHub may start scheduled runs late.
 
 That endpoint needs no key. To run it by hand: `python3 scripts/last_listened.py` (or `LAST_LISTENED_URL=… python3 scripts/last_listened.py`). Keep the two markers on their own lines. A line that starts with an HTML comment renders as raw HTML, which breaks the track link.
