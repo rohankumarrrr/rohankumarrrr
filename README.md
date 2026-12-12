@@ -11,7 +11,7 @@ before this: pinterest's first-party agentic harness for autonomous vulnerabilit
 statistics + cs @ uiuc in the background, with a [paper at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [livin' on a prayer](https://open.spotify.com/track/37ZJ0p5Jm13JPevGcx4SkF) by bon jovi
+currently listening to: [don't stop believin' \(2022 remaster\)](https://open.spotify.com/track/5RKQ5NdjSh2QzD4MaunT91) by journey
 <!-- last-listened:end -->
 
 <samp>
