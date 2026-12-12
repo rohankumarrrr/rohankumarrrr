@@ -11,7 +11,7 @@ before this: pinterest's first-party agentic harness for autonomous vulnerabilit
 statistics + cs @ uiuc in the background, with a [paper at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [feel the fiyaaaah \(with a$ap rocky & feat. takeoff\)](https://open.spotify.com/track/3SsJ17EnPIu1B4GZshqjIS) by metro boomin, a$ap rocky, takeoff
+currently listening to: [romeo must die](https://open.spotify.com/track/6aj3ZrwI9QdvYmAz46JVAS) by pi’erre bourne
 <!-- last-listened:end -->
 
 <samp>
