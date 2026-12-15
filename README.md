@@ -11,7 +11,7 @@ before this: pinterest's first-party agentic harness for autonomous vulnerabilit
 statistics + cs @ uiuc in the background, with a [paper at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [un-thinkable \(i'm ready\) \(feat. drake\) - remix](https://open.spotify.com/track/4o4wEDRqotccDTXiQ7TORu) by alicia keys, drake
+currently listening to: [dark fantasy](https://open.spotify.com/track/7yNK27ZTpHew0c55VvIJgm) by kanye west
 <!-- last-listened:end -->
 
 <samp>
