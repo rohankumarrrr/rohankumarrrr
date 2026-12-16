@@ -1,14 +1,16 @@
 <p align="center">
   <a href="https://www.rohan-is.me">
-    <img src="assets/channel-rack-462cdeef.svg" width="860" alt="FL Studio channel rack for [rohankumar] rohan-is.me, playing at 140 BPM. Channels: rohan...Master, cs+stats@uiuc, building vinskal, pinterest, prev@amazon, prev@uiuc hci, prev@relativity, chicago, nyc, rohan-is.me.">
+    <img src="assets/channel-rack-4d7f0e44.svg" width="860" alt="FL Studio channel rack for [rohankumar] rohan-is.me, playing at 140 BPM. Channels: rohan...Master, cs+stats@uiuc, prev@vinskal, pinterest, prev@amazon, prev@uiuc hci, prev@relativity, chicago, nyc, rohan-is.me.">
   </a>
 </p>
 
-building [vinskal](https://vinskal.com), a job search platform that finds the roles, tailors each application, and applies once you've signed off. i work on the discovery pipeline behind 500k+ live postings and the browser agent that does the applying.
+i'm a computer science graduate from the university of illinois urbana-champaign. i'm currently traveling and working on side projects while i figure out what's next. i've previously built:
 
-before this: pinterest's first-party agentic harness for autonomous vulnerability discovery and validation, and the personalization layer behind multilingual music recommendations for amazon music and alexa.
+- [vinskal](https://vinskal.com), the agentic workspace for job seekers.
+- pinterest's first-party agentic harness for autonomous vulnerability discovery and validation.
+- the personalization layer behind multilingual music recommendations for amazon music and alexa.
 
-statistics + cs @ uiuc in the background, with a [paper at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
+i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
 last listened to: [f\*\*\* my computer](https://open.spotify.com/track/5ZbztTcvj6QWWbeYsL4GTa) by ninajirachi

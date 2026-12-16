@@ -54,8 +54,8 @@ N_VIS = 41
 channels = [
     # name, kind, mixer, content
     ("rohan...Master", "master", "---", ("steps", "....xxxx....xxxx")),
-    ("cs+stats@uiuc", "dark", "1", ("steps", "x...x...x...x..x")),
-    ("building vinskal", "dark", "---", ("roll", [(0, 3, 6), (4, 2, 8), (8, 3, 5), (12, 2, 9), (16, 3, 6), (20, 2, 8), (24, 4, 3),
+    ("cs+stats@uiuc", "light", "1", ("steps", "x...x...x...x..x")),
+    ("prev@vinskal", "light", "---", ("roll", [(0, 3, 6), (4, 2, 8), (8, 3, 5), (12, 2, 9), (16, 3, 6), (20, 2, 8), (24, 4, 3),
                                                    (29, 2, 9), (32, 3, 6), (36, 2, 10), (40, 4, 7), (45, 2, 5)])),
     ("pinterest", "dark", "3", ("chords", [(0, 12, [2, 4, 6, 8]), (16, 12, [1, 3, 5, 9]), (32, 14, [2, 5, 7, 9])])),
     ("prev@amazon", "light", "9", ("steps", "xpxpxpxpxpxpxpxp")),
@@ -93,8 +93,8 @@ LEVELS = [levels(channel_notes(c[3])) for c in channels]
 MIX = [sum(lv[k] for lv in LEVELS) / len(LEVELS) for k in range(TICKS)]   # how much of the rack is playing
 
 NARROW, LIGHT, MICRO = "ptn", "rcl", "mic"
-ui_text = ("".join(c[0] for c in channels) + "0123456789-.:+ All Channel rack Line Today rohan kumar is building "
-           "vinskal.com [rohankumar] rohan-is.me ?")
+ui_text = ("".join(c[0] for c in channels) + "0123456789-.:+ All Channel rack Line Today rohan kumar is figuring "
+           "out what's next [rohankumar] rohan-is.me ?")
 fonts = (face(NARROW, "PT_Sans-Narrow-Web-Regular.ttf", ui_text)
          + face(LIGHT, "RobotoCondensed[wght].ttf", "0123456789:. Pattern", axes={"wght": 300})
          + face(MICRO, "Silkscreen-Regular.ttf", "PAT SONG M:S:CS MB 0123456789"))
@@ -212,7 +212,7 @@ for k, g in enumerate(glyphs):
     out.append(tool(548 + k * 28, 40, inner=g))
 out.append(f'<rect x="690" y="39" width="162" height="27" rx="2" fill="#fffffc" stroke="#d6d6d6"/>'
            + t(696, 51, "Today", 10, "#9b9da2") + t(722, 51, "rohan kumar is", 10.5, TEXT)
-           + t(696, 62.5, "building vinskal.com", 10.5, TEXT))
+           + t(696, 62.5, "figuring out what's next", 10.5, TEXT))
 
 # ── channel rack window ──
 RY = 72
@@ -318,5 +318,5 @@ def publish(content):
     print(f"README points at assets/{out.name}")
 
 publish(svg(W, H, "".join(out),
-      "FL Studio channel rack, [rohankumar] rohan-is.me at 140 BPM. Channels: rohan...Master, cs+stats@uiuc, building vinskal, pinterest, prev@amazon, prev@uiuc hci, prev@relativity, chicago, nyc, rohan-is.me.",
+      "FL Studio channel rack, [rohankumar] rohan-is.me at 140 BPM. Channels: rohan...Master, cs+stats@uiuc, prev@vinskal, pinterest, prev@amazon, prev@uiuc hci, prev@relativity, chicago, nyc, rohan-is.me.",
       family=NARROW, style=fonts + " " + " ".join(css)))
