@@ -9,6 +9,21 @@ README = Path(__file__).resolve().parent.parent / "README.md"
 START, END = "<!-- last-listened:start -->", "<!-- last-listened:end -->"
 DEFAULT_API_URL = "https://www.rohan-is.me/api/last-listened"
 
+PROFANE_STEMS = re.compile("fuck|shit|bitch|whore|cocksuck|asshole|dickhead|faggot|jizz|twat")
+PROFANE_WORDS = set(
+    "ass asses dumbass jackass badass smartass kickass fatass asshat asswipe cunt cunts cunty dick dicks cock cocks nigger niggers nigga niggas niggaz fag fags slut sluts slutty wank wanks wanker wankers wanking pussy pussies piss pissed pissing tits titty titties cum bastard bastards bollocks retard retards retarded spic spics kike kikes chink chinks coon coons gook gooks tranny trannies".split(" ")
+)
+LATIN_WORD = re.compile("[a-zÀ-ɏ]+", re.I)
+
+
+def is_profane(word):
+    lower = word.lower()
+    return bool(PROFANE_STEMS.search(lower)) or lower in PROFANE_WORDS
+
+
+def censor(text):
+    return LATIN_WORD.sub(lambda m: m[0][0] + "*" * (len(m[0]) - 1) if is_profane(m[0]) else m[0], text)
+
 
 def md_escape(s):
     return re.sub(r"([\\`*_{}\[\]<>()#+!|~])", r"\\\1", s)
@@ -49,9 +64,9 @@ def latest_track(api_url):
 
 def render(track):
     lead = "currently listening to" if track["now"] else "last listened to"
-    name = md_escape(track["name"].lower())
+    name = md_escape(censor(track["name"]).lower())
     title = f"[{name}]({track['url']})" if track["url"] else name
-    return f"{lead}: {title} by {md_escape(track['artist'].lower())}"
+    return f"{lead}: {title} by {md_escape(censor(track['artist']).lower())}"
 
 
 def main():
