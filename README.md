@@ -18,7 +18,6 @@ last listened to: [f\*\*\* my computer](https://open.spotify.com/track/5ZbztTcvj
 
 <samp>
   <a href="https://www.rohan-is.me">personal website</a> ·
-  <a href="https://vinskal.com">vinskal</a> ·
   <a href="https://www.rohan-is.me/ROHAN_KUMAR.pdf">resume</a> ·
   <a href="https://linkedin.com/in/rohankumarrr313">linkedin</a> ·
   <a href="https://x.com/rohankumarrr313">x</a> ·
