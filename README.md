@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [moonlight on the river](https://open.spotify.com/track/2OXn0rzeFW9h2BUViGlW3A) by mac demarco
+currently listening to: [broken ego](https://open.spotify.com/track/3U0LrdqkM2im4rZ01HhwAr) by weiland
 <!-- last-listened:end -->
 
 <samp>
