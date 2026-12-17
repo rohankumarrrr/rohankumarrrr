@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [feel complete](https://open.spotify.com/track/2bBh5UwbVLkA3WB44iXBye) by pinkpantheress
+currently listening to: [you might be sleeping](https://open.spotify.com/track/7GsBRXIgqFdEmaXbbn2HWe) by jakob, clairo
 <!-- last-listened:end -->
 
 <samp>
