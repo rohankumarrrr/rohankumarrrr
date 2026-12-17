@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [dark, dark, dark](https://open.spotify.com/track/6QAH2Ji6xjUOJDUoIq6gab) by gregory alan isakov
+currently listening to: [beneath oak trees](https://open.spotify.com/track/6xqmYE5XbgqOl4LO39g5v6) by dylan gossett
 <!-- last-listened:end -->
 
 <samp>
