@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [brush yo teeth](https://open.spotify.com/track/6KusWntdSVBI1UdlkLJ4wH) by chechive
+currently listening to: [summer sixteen](https://open.spotify.com/track/3vdp6L0u8LT7QIQuWQv2ea) by osamason
 <!-- last-listened:end -->
 
 <samp>
