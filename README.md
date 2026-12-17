@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [lovers rock](https://open.spotify.com/track/6dBUzqjtbnIa1TwYbyw5CM) by tv girl
+currently listening to: [talking 2 a ghost](https://open.spotify.com/track/5StL44sbYbHcxkA1eEY4x2) by osamason
 <!-- last-listened:end -->
 
 <samp>
