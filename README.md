@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [poker face](https://open.spotify.com/track/5R8dQOPq8haW94K7mgERlO) by lady gaga
+currently listening to: [ain't talkin' 'bout love - 2015 remaster](https://open.spotify.com/track/6fybp4N6eW3bsFAvARxyVe) by van halen
 <!-- last-listened:end -->
 
 <samp>
