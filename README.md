@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [flxr](https://open.spotify.com/track/1zCXBi4exzsUGCq73vG10v) by osamason
+currently listening to: [luv monëy \(with lancey foux\)](https://open.spotify.com/track/0crPNqWRWRaJnmTqULXAcj) by yeat, lancey foux
 <!-- last-listened:end -->
 
 <samp>
