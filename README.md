@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [don't look back in anger](https://open.spotify.com/track/7ppPZa3TRUSGKaks9wH7VT) by oasis
+last listened to: [pink skies \(feat. watchhouse\)](https://open.spotify.com/track/4Rl29H4elQZcDSIiM0vcHM) by zach bryan, watchhouse
 <!-- last-listened:end -->
 
 <samp>
