@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [slicked back](https://open.spotify.com/track/41v5ExDEEEvJsWAPo91aoj) by zach bryan
+currently listening to: [if they come lookin'](https://open.spotify.com/track/5TnEQex0PO8eVi1i6yDT7Q) by zach bryan
 <!-- last-listened:end -->
 
 <samp>
