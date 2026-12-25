@@ -20,7 +20,6 @@ def face(alias, filename, text, axes=None):
         from fontTools.varLib import instancer
         font = instancer.instantiateVariableFont(font, axes)
     opts = subset.Options()
-    opts.flavor = "woff"
     opts.layout_features = ["kern", "liga", "calt"]
     opts.name_IDs = [0, 13, 14]          # copyright + OFL licence text and URL
     opts.notdef_outline = True

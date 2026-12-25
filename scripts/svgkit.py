@@ -1,10 +1,6 @@
 """Small helpers for writing README SVGs."""
-from html import escape as _esc
+from html import escape as esc
 from pathlib import Path
-
-
-def esc(s):
-    return _esc(str(s), quote=True)
 
 
 def svg(w, h, body, title, family, style=""):
