@@ -58,10 +58,6 @@ def fetch_json(url):
         return json.load(resp)
 
 
-def latest_track(api_url):
-    return parse_track(fetch_json(api_url))
-
-
 def render(track):
     lead = "currently listening to" if track["now"] else "last listened to"
     name = md_escape(censor(track["name"]).lower())
@@ -72,7 +68,7 @@ def render(track):
 def main():
     api_url = os.environ.get("LAST_LISTENED_URL", DEFAULT_API_URL)
     try:
-        track = latest_track(api_url)
+        track = parse_track(fetch_json(api_url))
     except Exception as exc:
         sys.exit(f"last-listened request failed, README unchanged: {exc}")
     if not track:
