@@ -4,7 +4,7 @@
   </a>
 </p>
 
-i'm a computer science graduate from the university of illinois urbana-champaign. i'm currently traveling and working on side projects while i figure out what's next. i've previously built:
+i'm a computer science graduate from the university of illinois urbana-champaign. i'm currently traveling and working on side projects. i've previously built:
 
 - [vinskal](https://vinskal.com), the agentic workspace for job seekers.
 - pinterest's first-party agentic harness for autonomous vulnerability discovery and validation.
