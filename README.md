@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-last listened to: [possession](https://open.spotify.com/track/7fqzm05AMU8nxELARCtGZr) by ken carson
+last listened to: [pain talk \(with osamason\)](https://open.spotify.com/track/2zeooypNRRxcFEz5IwXPkG) by nettspend, osamason
 <!-- last-listened:end -->
 
 <samp>
