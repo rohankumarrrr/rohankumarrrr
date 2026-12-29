@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo).
 
 <!-- last-listened:start -->
-currently listening to: [kryptonite](https://open.spotify.com/track/4fZIgBiKQZsLqHQGj186G5) by ken carson
+last listened to: [flesh](https://open.spotify.com/track/2CiZcfcE9OE3GnQ8Jy7okI) by chechive
 <!-- last-listened:end -->
 
 <samp>
