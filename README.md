@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo) or [writing](https://www.rohan-is.me/writing).
 
 <!-- last-listened:start -->
-currently listening to: [kills](https://open.spotify.com/track/77ipBv6VTnz7UewTIVScho) by osamason
+currently listening to: [appreciation](https://open.spotify.com/track/19O5wyExKoHwZxbhFXMO2d) by benji blue bills
 <!-- last-listened:end -->
 
 <samp>
