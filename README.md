@@ -10,7 +10,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 - pinterest's first-party agentic harness for autonomous vulnerability discovery and validation.
 - the personalization layer behind multilingual music recommendations for amazon music and alexa.
 
-i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo). i also write sometimes: [rohan-is.me/writing](https://www.rohan-is.me/writing).
+i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo) or [writing](https://www.rohan-is.me/writing).
 
 <!-- last-listened:start -->
 last listened to: [her](https://open.spotify.com/track/4GNd7KTUx4LewNIj6oUyVA) by tdf, che
@@ -18,8 +18,9 @@ last listened to: [her](https://open.spotify.com/track/4GNd7KTUx4LewNIj6oUyVA) b
 
 <samp>
   <a href="https://www.rohan-is.me">personal website</a> ·
-  <a href="https://www.rohan-is.me/ROHAN_KUMAR.pdf">resume</a> ·
-  <a href="https://linkedin.com/in/rohankumarrr313">linkedin</a> ·
+  <a href="https://www.rohan-is.me/writing">blog</a> ·
   <a href="https://x.com/rohankumarrr313">x</a> ·
+  <a href="https://linkedin.com/in/rohankumarrr313">linkedin</a> ·
+  <a href="https://www.rohan-is.me/ROHAN_KUMAR.pdf">resume</a> ·
   <a href="mailto:rohankumarrr313@gmail.com">email</a>
 </samp>
