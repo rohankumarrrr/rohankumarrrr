@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo) or [writing](https://www.rohan-is.me/writing).
 
 <!-- last-listened:start -->
-currently listening to: [dhruva](https://open.spotify.com/track/4P2I6fZDSlMRPuwzyhyEiL) by roro
+last listened to: [vāstava](https://open.spotify.com/track/0tDRKmvFqOCm51BWWxoKyC) by roro, redwater
 <!-- last-listened:end -->
 
 <samp>
