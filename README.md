@@ -13,7 +13,7 @@ i'm a computer science graduate from the university of illinois urbana-champaign
 i also have a [poster at sigcse ts 2026](https://dl.acm.org/doi/10.1145/3770761.3777297). when i'm not building, i'm probably [producing music](https://www.youtube.com/watch?v=_RL_57Qamyo) or [writing](https://www.rohan-is.me/writing).
 
 <!-- last-listened:start -->
-currently listening to: [what you waiting for?](https://open.spotify.com/track/7bZsx7Zif6FIhrcZrh0LVm) by gwen stefani
+currently listening to: [that power](https://open.spotify.com/track/7g4kv8dGaR8mHjxL2WP9ej) by childish gambino
 <!-- last-listened:end -->
 
 <samp>
